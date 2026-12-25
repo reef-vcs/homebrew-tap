@@ -3,28 +3,28 @@
 class Reef < Formula
   desc "Version control for fleets of coding agents"
   homepage "https://github.com/reef-vcs/reef"
-  version "0.5.0"
+  version "0.5.1"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/reef-vcs/reef/releases/download/v0.5.0/reef-0.5.0-aarch64-apple-darwin.tar.gz"
-      sha256 "10781cf8163ed6d1eb787c8266b631c4c0c6623d5f2550818dcdf5e83d8e6986"
+      url "https://github.com/reef-vcs/reef/releases/download/v0.5.1/reef-0.5.1-aarch64-apple-darwin.tar.gz"
+      sha256 "4bcf20790c2946e282ff2c770f5946682c9f2644d8ff8a432f5c59d01632cfcc"
     end
     on_intel do
-      url "https://github.com/reef-vcs/reef/releases/download/v0.5.0/reef-0.5.0-x86_64-apple-darwin.tar.gz"
-      sha256 "cea4323c9608f966fc9d98a34aa40d0f8cf178a1505744372bae22206f1fc04c"
+      url "https://github.com/reef-vcs/reef/releases/download/v0.5.1/reef-0.5.1-x86_64-apple-darwin.tar.gz"
+      sha256 "c8517129488c0f4cd52ee7ea2db7de0ed5d29049f1698a3def8e936a93301d46"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/reef-vcs/reef/releases/download/v0.5.0/reef-0.5.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "a9163dbde98acef78b1e08be8980c860e75386b5a7da775f1743825974fc22cd"
+      url "https://github.com/reef-vcs/reef/releases/download/v0.5.1/reef-0.5.1-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "61ec9573ad3f636054f8a56e9a7db554f6a3b37dd6f1d4faf2fd94a77b1f6a4c"
     end
     on_intel do
-      url "https://github.com/reef-vcs/reef/releases/download/v0.5.0/reef-0.5.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "da257d061b7790e577c2a9227721100ab96d90a44e98af49bcfe573e8f2ea1ad"
+      url "https://github.com/reef-vcs/reef/releases/download/v0.5.1/reef-0.5.1-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "08439fd33467c3a0a2ee04c3dd2d745231f54f3ec486729934d49db05bf7c96e"
     end
   end
 
